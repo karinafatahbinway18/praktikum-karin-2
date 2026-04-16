@@ -28,3 +28,28 @@ padding: 20px;
 background-color: #999494;
 padding: 20px;
 }
+
+/* ===== KHUSUS TUGAS 2 ===== */
+.tugas2 {
+    background-color: #e3f2fd;
+}
+
+.tugas2 header {
+    background-color: #2196f3;
+}
+
+.tugas2 h2 {
+    color: #0d47a1;
+}
+
+.tugas2 table {
+    border: 2px solid #2196f3;
+}
+
+.tugas2 a {
+    background-color: #2196f3;
+}
+
+.tugas2 a:hover {
+    background-color: #0d47a1;
+}
