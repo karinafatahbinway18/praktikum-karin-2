@@ -35,21 +35,21 @@ padding: 20px;
 }
 
 .tugas2 header {
-    background-color: #2196f3;
+    background-color: #f321f3;
 }
 
 .tugas2 h2 {
-    color: #0d47a1;
+    color: #a90bbe;
 }
 
 .tugas2 table {
-    border: 2px solid #2196f3;
+    border: 2px solid #f321c2;
 }
 
 .tugas2 a {
-    background-color: #2196f3;
+    background-color: #e221f3;
 }
 
 .tugas2 a:hover {
-    background-color: #0d47a1;
+    background-color: #830da1;
 }
